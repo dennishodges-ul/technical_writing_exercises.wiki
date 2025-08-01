@@ -4,7 +4,7 @@
 
 Welcome to the technical_writing_exercises wiki!
 
-![Texas Instruments personal computer](https://github.com/dennishodges-ul/technical_writing_exercises
+![Texas Instruments personal computer](TI994a.jpg)
 
 |col 1|col 2|col3|
 |---|---|---|
