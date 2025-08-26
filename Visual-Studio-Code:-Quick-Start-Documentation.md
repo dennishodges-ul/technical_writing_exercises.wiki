@@ -23,7 +23,7 @@ Visual Studio Code (VS Code) is a free, open-source code editor developed by Mic
 - Run and debug code using the built-in debugger.
 
 ## Interface
-![alt text](image.png)
+![alt text](https://github.com/dennishodges-ul/technical_writing_exercises/blob/main/image.png)
 
 ## Extensions
 - Access the Extensions view by clicking the Extensions icon in the Activity Bar.
